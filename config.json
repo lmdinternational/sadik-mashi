@@ -1,0 +1,129 @@
+{
+  "organization": {
+    "name": "Sadik Mashi India",
+    "tagline": "Transforming Lives, Building Communities",
+    "mission": "At Sadik Mashi India, we believe in the power of collective action to transform lives and communities. Our mission is to provide comprehensive support through education, healthcare, skill development, and social welfare programs that create lasting positive impact.",
+    "vision": "To build a society where every individual has access to quality education, healthcare, and opportunities for personal and professional growth, regardless of their background or circumstances.",
+    "founded": "2008",
+    "registration": "NGO Registration Number: [TO BE UPDATED]"
+  },
+  "contact": {
+    "address": "123 Community Street, New Delhi, India 110001",
+    "phone": "+91-11-2345-6789",
+    "email": "info@sadikmasihindia.org.in",
+    "website": "https://sadikmasihindia.org.in",
+    "office_hours": "Monday - Friday: 9:00 AM - 6:00 PM, Saturday: 9:00 AM - 2:00 PM"
+  },
+  "social_media": {
+    "facebook": "https://facebook.com/sadikmasihindia",
+    "twitter": "https://twitter.com/sadikmasihindia",
+    "instagram": "https://instagram.com/sadikmasihindia",
+    "linkedin": "https://linkedin.com/company/sadikmasihindia",
+    "youtube": "https://youtube.com/channel/sadikmasihindia"
+  },
+  "statistics": {
+    "lives_impacted": 10000,
+    "communities_served": 50,
+    "years_of_service": 15,
+    "children_educated": 5000,
+    "healthcare_services": 25000,
+    "people_skilled": 3000,
+    "villages_reached": 100
+  },
+  "programs": [
+    {
+      "title": "Education & Literacy",
+      "icon": "fas fa-graduation-cap",
+      "description": "Providing quality education, adult literacy programs, and educational resources to underserved communities.",
+      "features": [
+        "Primary and secondary education support",
+        "Adult literacy programs",
+        "Educational scholarships",
+        "Digital literacy training"
+      ]
+    },
+    {
+      "title": "Healthcare Services",
+      "icon": "fas fa-heartbeat",
+      "description": "Ensuring access to quality healthcare services and promoting health awareness in rural and urban communities.",
+      "features": [
+        "Mobile health clinics",
+        "Health awareness campaigns",
+        "Maternal and child health programs",
+        "Mental health support"
+      ]
+    },
+    {
+      "title": "Skill Development",
+      "icon": "fas fa-tools",
+      "description": "Empowering individuals with vocational skills and entrepreneurship training for sustainable livelihoods.",
+      "features": [
+        "Vocational training programs",
+        "Entrepreneurship development",
+        "Women's empowerment initiatives",
+        "Youth development programs"
+      ]
+    },
+    {
+      "title": "Community Development",
+      "icon": "fas fa-home",
+      "description": "Building stronger communities through infrastructure development and social welfare programs.",
+      "features": [
+        "Clean water initiatives",
+        "Sanitation programs",
+        "Housing assistance",
+        "Emergency relief services"
+      ]
+    }
+  ],
+  "testimonials": [
+    {
+      "text": "Thanks to Sadik Mashi India's education program, my daughter is now the first in our family to graduate from college. This has changed our entire family's future.",
+      "author": "Priya Sharma, Beneficiary Parent"
+    },
+    {
+      "text": "The skill development program helped me start my own tailoring business. I can now support my family and even employ other women from my village.",
+      "author": "Meera Devi, Program Graduate"
+    },
+    {
+      "text": "The mobile health clinic has been a lifesaver for our remote village. Regular health checkups have significantly improved our community's health.",
+      "author": "Rajan Kumar, Village Leader"
+    }
+  ],
+  "donation_amounts": [
+    {
+      "amount": 500,
+      "impact": "Provides educational materials for 5 children"
+    },
+    {
+      "amount": 1000,
+      "impact": "Funds a health checkup camp for 20 people"
+    },
+    {
+      "amount": 2500,
+      "impact": "Supports vocational training for 2 individuals"
+    },
+    {
+      "amount": 5000,
+      "impact": "Enables clean water access for a small village"
+    }
+  ],
+  "core_values": [
+    {
+      "icon": "fas fa-heart",
+      "text": "Compassion and empathy in all our actions"
+    },
+    {
+      "icon": "fas fa-users",
+      "text": "Community-centered approach"
+    },
+    {
+      "icon": "fas fa-balance-scale",
+      "text": "Transparency and accountability"
+    },
+    {
+      "icon": "fas fa-leaf",
+      "text": "Sustainable development practices"
+    }
+  ]
+}
